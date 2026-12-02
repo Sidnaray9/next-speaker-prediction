@@ -1,0 +1,27 @@
+{
+  "note": "Saved outputs of the original run (single run, seed 42, Colab GPU). Data counts are reproduced exactly by scripts/run_experiments.py --data-only.",
+  "data": {"words": 986960, "turns": 212312, "four_speaker_turns": 197482, "meetings": 147, "examples": 196159,
+           "train": {"meetings": 117, "examples": 159928}, "dev": {"meetings": 15, "examples": 15220},
+           "test": {"meetings": 15, "examples": 21011}, "vocab_size": 10336},
+  "model": {"trainable_parameters": 2034436, "best_epoch": 2, "stopped_epoch": 7, "best_dev_macro_f1": 0.7174},
+  "test": {
+    "full model": {"accuracy": 0.7141, "macro_precision": 0.7110, "macro_recall": 0.7129, "macro_f1": 0.7118,
+                   "f1_by_speaker": {"A": 0.7239, "B": 0.7132, "C": 0.7286, "D": 0.6815}},
+    "no dialogue history": {"accuracy": 0.3285, "macro_f1": 0.3056},
+    "no speaker identities": {"accuracy": 0.2602, "macro_f1": 0.2498},
+    "current utterance text only": {"accuracy": 0.2598, "macro_f1": 0.2495}
+  },
+  "baselines": {
+    "previous speaker speaks again": {"accuracy": 0.6766, "macro_f1": 0.6738},
+    "majority speaker": {"accuracy": 0.2853, "macro_f1": 0.1110},
+    "random": {"accuracy": 0.2498, "macro_f1": 0.2480},
+    "current speaker continues": {"accuracy": 0.0552, "macro_f1": 0.0550}
+  },
+  "error_slices_accuracy": {
+    "speaker changes": [19851, 0.7455], "same speaker continues": [1160, 0.1767],
+    "1 to 3 words": [13786, 0.7677], "4 to 8 words": [2113, 0.5490], "9 to 20 words": [1504, 0.4993],
+    "over 20 words": [815, 0.4466], "question-like": [995, 0.6533], "not question-like": [20016, 0.7171],
+    "2 speakers in history": [5723, 0.7674], "3 speakers": [11663, 0.7086], "4 speakers": [3590, 0.6457],
+    "mean confidence correct / wrong": [0.7666, 0.6033]
+  }
+}

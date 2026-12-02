@@ -1,0 +1,14 @@
+{
+  "words": 986960,
+  "turns": 212312,
+  "four_speaker_turns": 197482,
+  "meetings": 147,
+  "examples": 196159,
+  "train_examples": 159928,
+  "dev_examples": 15220,
+  "test_examples": 21011,
+  "train_meetings": 117,
+  "dev_meetings": 15,
+  "test_meetings": 15,
+  "test_same_speaker_share": 0.0475
+}

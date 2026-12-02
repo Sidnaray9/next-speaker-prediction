@@ -1,0 +1,20 @@
+data_dir: data/ami          # AMI annotations are downloaded here (git-ignored)
+max_gap: 0.5                # seconds; same-speaker words closer than this form one turn
+history: 8                  # previous turns the model sees
+seed: 42
+min_word_count: 2
+
+emb_dim: 128
+word_hidden: 128
+ctx_hidden: 128
+spk_dim: 16
+dropout: 0.3
+
+batch_size: 32
+lr: 3.0e-4
+weight_decay: 1.0e-4
+grad_clip: 1.0
+max_epochs: 25
+patience: 5
+ablation_max_epochs: 15
+ablation_patience: 3
